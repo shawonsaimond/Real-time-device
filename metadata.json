@@ -1,0 +1,6 @@
+{
+  "name": "Device Sync Console",
+  "description": "A modern, full-stack dashboard to monitor notifications, incoming calls, and messages from linked companion devices using custom Python integrations and ADB tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
